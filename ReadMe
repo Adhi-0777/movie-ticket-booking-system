@@ -1,0 +1,24 @@
+# Movie Ticket Booking System 🎬
+
+## Tech Stack
+- Java
+- Spring Boot
+- MySQL
+- REST API
+
+## Features
+- Create Theatre
+- Add Movie
+- Create Show
+- Book Tickets
+
+## API Endpoints
+- POST /theatre
+- POST /movie
+- POST /show
+- POST /booking
+
+## How to Run
+1. Clone repo
+2. Run Spring Boot
+3. Use Postman
